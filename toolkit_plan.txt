@@ -1,0 +1,23 @@
+PERSONAL MINI-TOOLKIT - PROJECT PLAN
+
+1. TO-DO LIST
+This tool allows the user to add tasks, view all tasks, and remove a task.
+Concepts: list, while loop, conditionals, input, f-strings.
+
+2. SIMPLE CALCULATOR
+This tool allows the user to add, subtract, multiply, or divide two numbers.
+Concepts: variables, input, conditionals, arithmetic operators, f-strings.
+
+3. NUMBER GUESSING GAME
+This tool asks the user to guess a secret number between 1 and 10 until they guess correctly or choose to stop.
+Concepts: loop, conditionals, variables, input, random number, f-strings.
+
+MENU TEXT
+Welcome to my Personal Mini-Toolkit!
+
+1. To-Do List
+2. Simple Calculator
+3. Number Guessing Game
+4. Quit
+
+Enter your choice (1-4):
